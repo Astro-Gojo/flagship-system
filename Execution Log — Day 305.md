@@ -2,47 +2,29 @@
 
 
 
-**Topic:** Page Faults \& Demand Paging
+**Topic:** CPU Scheduling
 
 
 
-**Session:** Micro
+**Session:** Nano
 
 
 
 **Core Concepts:**
 
-* Page faults.
-* Demand paging.
-* Storage-backed page loading.
-* Page-table updates.
-* Thrashing.
+Selecting which ready task receives CPU time.
 
-
-
-**What I Learned:**
-
-* Page faults require OS intervention.
-* Pages can be loaded from storage into RAM when needed.
-* Demand paging avoids loading unused pages unnecessarily.
-* Excessive page faults can degrade system performance.
-* Storage I/O latency can become a major bottleneck.
 
 
 
 **Key Systems Insight:**
 
-A powerful CPU cannot compensate for a system constantly waiting on slow storage operations.
+Scheduling balances fairness, responsiveness, and throughput.
 
-
-
-**Hardware Insight:**
-
-On the Raspberry Pi, excessive page faults can cause storage I/O to become a bottleneck, particularly when using a microSD card.
 
 
 
 **Foundation Principle:**
 
-Memory management must balance RAM utilization, storage I/O, and execution performance.
+CPU time is a limited resource that must be distributed intelligently.
 
