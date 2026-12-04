@@ -2,47 +2,28 @@
 
 
 
-**Topic: Page Faults \& Demand Paging**
+**Topic: Preemptive vs Non-Preemptive Scheduling**
 
 
 
-**Session:** Micro
+**Session:** Nano
 
 
 
 **Core Concepts:**
 
-* Page faults.
-* Demand paging.
-* Storage-backed page loading.
-* Page-table updates.
-* Thrashing.
-
-
-
-**What I Learned:**
-
-* Page faults require OS intervention.
-* Pages can be loaded from storage into RAM when needed.
-* Demand paging avoids loading unused pages unnecessarily.
-* Excessive page faults can degrade system performance.
-* Storage I/O latency can become a major bottleneck.
+Different approaches to controlling CPU execution.
 
 
 
 **Key Systems Insight:**
 
-A powerful CPU cannot compensate for a system constantly waiting on slow storage operations.
+Preemptive scheduling allows the OS to interrupt executing tasks.
 
-
-
-**Hardware Insight:**
-
-On the Raspberry Pi, excessive page faults can cause storage I/O to become a bottleneck, particularly when using a microSD card.
 
 
 
 **Foundation Principle:**
 
-Memory management must balance RAM utilization, storage I/O, and execution performance.
+Execution control determines system responsiveness.
 
